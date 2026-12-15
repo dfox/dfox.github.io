@@ -4,3 +4,6 @@ _site
 .DS_Store
 .idea
 
+
+# Original source files (photo has GPS metadata); web-ready copies live in images/
+source-images/
