@@ -1,24 +1,121 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
+<!--
+	Based on Dimension by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
 <html>
-<head>
-    <title>David Fox</title>
-    <link rel="stylesheet" href="css/styles.css"/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" type="image/png" href="images/favicon.png"/>
-</head>
-<body>
-<section id="main">
-    <div id="content">
-        <h1>David Fox</h1>
-        <p>Software Developer, Musician, Artist</p>
-        <ul>
-            <li><a href="https://www.linkedin.com/in/dmfox/">LinkedIn</a></li>
-            <li><a href="https://github.com/dfox">Github</a></li>
-            <li>Email me at dfox.io</li>
-        </ul>
-    </div>
-</section>
-</body>
+	<head>
+		<title>David Fox</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="David Fox — Software Developer, Musician, Artist" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="shortcut icon" type="image/png" href="images/favicon.png" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="logo">
+							<img src="images/logo.svg" alt="David Fox logo" />
+						</div>
+						<div class="content">
+							<div class="inner">
+								<h1>David Fox</h1>
+								<p>Software Developer, Musician, Artist</p>
+							</div>
+						</div>
+						<nav>
+							<ul>
+								<li><a href="#about">About</a></li>
+								<li><a href="#work">Work</a></li>
+								<li><a href="#art">Art</a></li>
+								<li><a href="#contact">Contact</a></li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- About -->
+							<article id="about">
+								<h2 class="major">About</h2>
+								<span class="image left"><img src="images/author.jpg" alt="David Fox" /></span>
+								<!-- TODO: replace with your own summary -->
+								<p>I'm a software developer who loves building things — whether that's code or <a href="https://soundcloud.com/dfx-musik">music</a>. (A long time ago, it was <a href="#art">sculpture</a>, too.)</p>
+								<p>I'm currently looking for my next role. If you're hiring, I'd love to <a href="#contact">hear from you</a>.</p>
+							</article>
+
+						<!-- Work -->
+							<article id="work">
+								<h2 class="major">Work</h2>
+								<!-- TODO: add highlights, featured projects, and a résumé link -->
+								<p>A selection of my projects lives on <a href="https://github.com/dfox">GitHub</a>, and my experience is on <a href="https://www.linkedin.com/in/dmfox/">LinkedIn</a>.</p>
+								<ul class="actions">
+									<li><a href="https://github.com/dfox" class="button primary icon brands fa-github">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/dmfox/" class="button icon brands fa-linkedin">LinkedIn</a></li>
+								</ul>
+							</article>
+
+						<!-- Art -->
+							<article id="art">
+								<h2 class="major">Art</h2>
+								<p>A long time ago, I made some sculpture. Here are a few of the pieces.</p>
+								<div class="gallery">
+									<a href="images/sculpture/the-twins.jpg"><img src="images/sculpture/thumbs/the-twins.jpg" alt="The Twins" /></a>
+									<a href="images/sculpture/fat-man.jpg"><img src="images/sculpture/thumbs/fat-man.jpg" alt="Fat Man" /></a>
+									<a href="images/sculpture/alien.jpg"><img src="images/sculpture/thumbs/alien.jpg" alt="Alien" /></a>
+									<a href="images/sculpture/untitled-2.jpg"><img src="images/sculpture/thumbs/untitled-2.jpg" alt="Untitled 2" /></a>
+									<a href="images/sculpture/untitled-top.jpg"><img src="images/sculpture/thumbs/untitled-top.jpg" alt="Untitled (top)" /></a>
+									<a href="images/sculpture/untitled-side.jpg"><img src="images/sculpture/thumbs/untitled-side.jpg" alt="Untitled (side)" /></a>
+								</div>
+							</article>
+
+						<!-- Contact -->
+							<article id="contact">
+								<h2 class="major">Contact</h2>
+								<p>The best way to reach me is by <a href="#contact" class="js-email">email</a>. You can also find me here:</p>
+								<ul class="icons">
+									<li><a href="#contact" class="js-email icon solid fa-envelope"><span class="label">Email</span></a></li>
+									<li><a href="https://www.linkedin.com/in/dmfox/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/dfox" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+									<li><a href="https://soundcloud.com/dfx-musik" class="icon brands fa-soundcloud"><span class="label">SoundCloud</span></a></li>
+								</ul>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<p class="copyright">&copy; David Fox. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</footer>
+
+			</div>
+
+		<!-- BG -->
+			<div id="bg"></div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script>
+				// Build the email link at runtime so the address never appears in the HTML for scrapers.
+				(function () {
+					var addr = ['oi.xofd', 'em'].map(function (s) { return s.split('').reverse().join(''); });
+					var href = 'mailto:' + addr[1] + '@' + addr[0];
+					document.querySelectorAll('a.js-email').forEach(function (a) { a.href = href; });
+				})();
+			</script>
+
+	</body>
 </html>
